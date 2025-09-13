@@ -1,0 +1,18 @@
+[package]
+name = "BlockchainJournal"
+version = "1.0.0"
+authors = []
+
+[addresses]
+BlockchainJournal = "_" # This will use the deploying account's address
+# OR use your specific address:
+# BlockchainJournal = "0xa30a5776780a8fe668bcd15978a393cd521f466299c6d2804b36d986cc8e481a"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "mainnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
